@@ -2,7 +2,7 @@ class HomekitCli < Formula
   desc "Control Apple HomeKit devices from the command line"
   homepage "https://github.com/jakemarsh/homekit-cli"
   url "https://github.com/jakemarsh/homekit-cli/releases/download/v1.0.0/homekit-cli-1.0.0-universal.tar.gz"
-  sha256 "PLACEHOLDER_SHA256_AFTER_RELEASE"
+  sha256 "36b63bb01917537b96bb972a2e1591ede3610ac827e7eab2c59e9ab20b1646e6"
   license "MIT"
 
   depends_on :macos
